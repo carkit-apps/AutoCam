@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AutoCam 1.1.0: Carkit's colours (0.8.6), with AutoCam's own accent. Night. -->
+<resources>
+    <color name="kit_bg">#0B0E12</color>
+    <color name="kit_rail_selected">#1A2028</color>
+    <color name="kit_tile">#1C2129</color>
+    <color name="kit_tile_pressed">#262C35</color>
+    <color name="kit_line">#2B323B</color>
+    <color name="kit_field">#2B323C</color>
+    <color name="kit_text">#EDF0F4</color>
+    <color name="kit_dim">#A3ACB7</color>
+    <color name="kit_faint">#78828D</color>
+    <color name="kit_icon">#D5DAE1</color>
+    <color name="kit_badge">#2B323C</color>
+    <color name="kit_accent">#5B8DEF</color>
+    <color name="kit_accent_soft">#1D2B42</color>
+    <color name="kit_on_accent">#FFFFFF</color>
+    <color name="kit_switch_on">#2F6FD0</color>
+    <color name="kit_track_off">#404347</color>
+    <color name="kit_thumb_on">#E7F0FF</color>
+    <color name="kit_thumb_off">#ECECED</color>
+    <color name="kit_seg_selected">#48515D</color>
+    <color name="kit_seg_stroke">#58626F</color>
+    <color name="kit_shadow">#000000</color>
+    <color name="kit_good">#5CCB8A</color>
+    <color name="kit_good_fill">#1E9A55</color>
+    <color name="kit_good_soft">#173325</color>
+    <color name="kit_warn">#F0B45A</color>
+    <color name="kit_warn_fill">#D98A12</color>
+    <color name="kit_warn_soft">#33281A</color>
+    <color name="kit_bad">#FF8A80</color>
+    <color name="kit_bad_soft">#3A1F1E</color>
+    <color name="kit_bad_button">#C9413A</color>
+    <color name="kit_code_bg">#232A32</color>
+</resources>
