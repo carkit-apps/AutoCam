@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AutoCam: colours of the large camera view; the same by day and by night (it is all picture) -->
+<resources>
+    <color name="autocam_large_bg">#FF0B0E11</color>
+    <color name="autocam_large_button">#FF1F262E</color>
+    <color name="autocam_large_chosen">#FF2F6FD0</color>
+    <color name="autocam_large_text">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AutoCam: the parts of Live cameras, sized for the car's 2560 x 1600 screen at 160 dpi (1 dp = 1 px). -->
+<resources>
+    <style name="AutoCam" />
+
+    <!-- the status pill and the warning -->
+    <style name="AutoCam.Pill">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">68dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">30dp</item>
+        <item name="android:paddingEnd">30dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- a camera's name, bottom left of its picture, on a dark backing -->
+    <style name="AutoCam.TileLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">14dp</item>
+        <item name="android:layout_marginBottom">14dp</item>
+        <item name="android:background">@drawable/autocam_tile_label</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingBottom">6dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">#FFFFFFFF</item>
+        <item name="android:textSize">25sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- a camera's state, top right of its picture: "REC", "No picture", "Reconnecting…" -->
+    <style name="AutoCam.TileBadge" parent="AutoCam.TileLabel">
+        <item name="android:layout_marginStart">0dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="android:layout_marginEnd">14dp</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <!-- the buttons under the pictures -->
+    <style name="AutoCam.BarButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">108dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingStart">34dp</item>
+        <item name="android:paddingEnd">38dp</item>
+        <item name="android:background">@drawable/autocam_bar_button</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+    <style name="AutoCam.BarIcon">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:tint">@color/kit_icon</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+    <style name="AutoCam.BarLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">20dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@color/kit_text</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>
