@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EVCam Car: the cell drawn in the head unit's top bar while recording. Same frame as Custom Profiles' own top-bar
+     cells (match_parent frame, a 59dp row, centred content), only a red dot in it. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/evcamcar_status_cell"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="59dp"
+        android:layout_gravity="center_vertical"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/evcamcar_status_dot"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_evcamcar_rec_dot" />
+    </LinearLayout>
+</FrameLayout>

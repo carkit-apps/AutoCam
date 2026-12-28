@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Every colour comes from kit_colors.xml, which has a day and a night version. -->
+    <style name="Theme.Cam" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/kit_accent</item>
+        <item name="colorPrimaryDark">@color/kit_bg</item>
+        <item name="colorAccent">@color/kit_accent</item>
+        <item name="android:colorBackground">@color/kit_bg</item>
+        <item name="android:windowBackground">@color/kit_bg</item>
+        <item name="android:textColorPrimary">@color/kit_text</item>
+        <item name="android:textColorSecondary">@color/kit_dim</item>
+        <item name="android:statusBarColor">@color/kit_bg</item>
+        <item name="android:navigationBarColor">@color/kit_bg</item>
+    </style>
+
+    <!-- The main screen without the system's starting window, so a hidden start (recording while driving) shows nothing
+         at all; opening it by hand shows the screen once it is drawn. -->
+    <style name="Theme.Cam.NoPreview" parent="Theme.Cam">
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+</resources>

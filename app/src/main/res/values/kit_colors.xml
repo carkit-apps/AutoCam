@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AutoCam 1.1.0: Carkit's colours (0.8.6), with AutoCam's own accent. Day. -->
+<resources>
+    <color name="kit_bg">#D3DBE5</color>
+    <color name="kit_rail_selected">#E4EAF1</color>
+    <color name="kit_tile">#F9FAFC</color>
+    <color name="kit_tile_pressed">#EDF0F5</color>
+    <color name="kit_line">#E3E7ED</color>
+    <color name="kit_field">#E3E8EE</color>
+    <color name="kit_text">#15181C</color>
+    <color name="kit_dim">#5B6570</color>
+    <color name="kit_faint">#8A939D</color>
+    <color name="kit_icon">#2C333B</color>
+    <color name="kit_badge">#E3E8EE</color>
+    <color name="kit_accent">#2F6FD0</color>
+    <color name="kit_accent_soft">#DCE7F8</color>
+    <color name="kit_on_accent">#FFFFFF</color>
+        <color name="kit_switch_on">#2F6FD0</color>
+    <color name="kit_track_off">#B8BECC</color>
+    <color name="kit_thumb_on">#FFFFFF</color>
+    <color name="kit_thumb_off">#FFFFFF</color>
+        <color name="kit_seg_selected">#FFFFFF</color>
+    <color name="kit_seg_stroke">#CBD2DC</color>
+    <color name="kit_shadow">#5A6B80</color>
+    <color name="kit_good">#13834A</color>
+    <color name="kit_good_fill">#1FA35A</color>
+    <color name="kit_good_soft">#DDF2E5</color>
+    <color name="kit_warn">#965700</color>
+    <color name="kit_warn_fill">#EE9B1C</color>
+    <color name="kit_warn_soft">#FCEDD5</color>
+    <color name="kit_bad">#B3261E</color>
+    <color name="kit_bad_soft">#FBE4E2</color>
+    <color name="kit_bad_button">#B3261E</color>
+    <color name="kit_code_bg">#E9EDF2</color>
+    <!-- a QR code is always dark on white -->
+    <color name="kit_code_paper">#FFFFFF</color>
+</resources>

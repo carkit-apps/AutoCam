@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AutoCam</string>
+    <string name="accessibility_service_description">Helps AutoCam keep running in the background, so it records when you drive off.\n\nIt doesn’t read the screen, doesn’t press anything and collects nothing.</string>
+</resources>
