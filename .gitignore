@@ -1,0 +1,18 @@
+.gradle/
+build/
+*/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+*.log
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Never publish a signing key or its password
+*.jks
+*.keystore
+*.p12
+*.pfx
+password*.txt
