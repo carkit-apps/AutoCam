@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AutoCam: the record button (on); it never blinks -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape android:shape="oval"><solid android:color="@color/kit_badge" /><stroke android:width="4dp" android:color="#FFE53935" /></shape></item>
+    <item android:left="23dp" android:top="23dp" android:right="23dp" android:bottom="23dp"><shape><corners android:radius="5dp" /><solid android:color="#FFE53935" /></shape></item>
+</layer-list>
